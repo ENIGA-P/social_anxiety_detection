@@ -1,0 +1,27 @@
+# Virtual Environment
+anxiety_env/
+env/
+venv/
+.env
+
+# Models
+*.joblib
+*.pkl
+*.h5
+*.pt
+
+# Datasets and Data
+data/
+dataser/
+dataset/
+sample_video_dataset/
+*.csv
+*.mp4
+*.avi
+
+# Outputs
+results/
+
+# Python caches
+__pycache__/
+*.pyc
